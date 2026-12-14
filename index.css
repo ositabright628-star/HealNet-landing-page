@@ -1,0 +1,494 @@
+.join{
+    background: linear-gradient(101.91deg, #A7E2FF 0%, #0095DE 87.74%);
+   padding-bottom: 16px;
+   padding-top: 16px;
+   padding-left: 24px;
+   padding-right: 24px;
+    border-radius: 12px;
+    color: rgba(255, 255, 255, 1);
+    width: 130px;
+    height: 56px;
+  font-family: "Manrope";
+  border: none;
+}
+body{
+ overflow-x: hidden;
+
+}
+
+.mn{
+    display: flex;
+    gap: 11%;
+   font-family: "Manrope";
+}
+.sdf{
+    text-align: center;
+   margin-bottom: 4%;
+   font-family: "Manrope";
+}
+.jd{
+    line-height: 24px;
+    font-family: "Manrope";
+}
+.dw{
+    display: flex;
+    gap: 3%;
+    align-items: center;
+    justify-content: center;
+    font-family: "Manrope";
+}
+.sak{
+    margin-top: 9%;
+  border: 2px solid  #95DDFF;
+border-radius: 28px;
+justify-content: center;
+align-items: center;
+font-family: "Manrope";
+
+}
+.ccx{
+   align-content: center;
+   display: flex;
+    justify-content: center;
+
+    font-family: "Manrope";
+  
+}
+.st{
+    display: flex;
+    gap: 3%;
+}
+.wnm{
+       align-items: center;
+       display: flex;
+       gap: 15%;
+        font-family: "Manrope";
+}
+.fol{
+    display: flex;
+  align-items: center;
+  position: relative;
+   font-family: "Manrope";
+}
+.ci{
+    z-index: 0;
+    position: absolute;
+    top: 504%;
+    left: 2.9%;
+     font-family: "Manrope";
+}
+.cii{
+     z-index: 0;
+    position: absolute;
+    top: 533%;
+    left: 2.9%; 
+     font-family: "Manrope";
+}
+.woo{
+   font-weight: 700;
+   font-size: 40px;
+    font-family: "Manrope";
+}
+.isd{
+    display: flex;
+    margin-top: 2%;
+    margin-bottom: 5%;
+      font-family: "Manrope";
+      gap: 7%;
+      align-items: center; 
+      margin-left: 11px;
+      margin-right: 11px;
+      justify-content: center;
+}
+.rpm{
+    color:  rgba(1, 121, 180, 1);
+    font-weight: 800;
+    font-size: 48px;
+    margin-bottom: 0;
+
+}
+.wop{
+    position: absolute;
+    z-index: 0;
+    left: -1.2%;
+    top: 610%;
+}
+.rrc{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.api{
+     position: absolute;
+     z-index: 0;
+     left: 90%;
+     top: 720%;
+}
+.jqp{
+    display: flex;
+    width: 38%;
+   gap: 1.5%;
+    align-items: center;
+    border: 2px solid rgba(78, 198, 255, 1);
+border-radius: 20px;
+padding: 28px 40px;
+background: radial-gradient(192.09% 498.22% at 0% 12.07%, #EBF8FF 2.36%, #FDFEFF 49.86%) /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+;
+z-index: 1;
+}
+.zt{
+    display: flex;
+    gap: 8%;
+    justify-content: center;
+    position: relative;
+      font-family: "Manrope";
+    
+}
+.uii{
+     align-items: center;
+    display: flex;
+     justify-content: center;
+     z-index: 0;
+    position: absolute;
+    width: 246px;
+    height: 56px;
+    gap: 4px;
+    color: rgba(21, 178, 255, 1);
+    background-color: rgba(239, 249, 255, 1);
+border-radius: 12px;
+border: none;
+}
+.dwhw{
+    top: 775%;
+    left: 13.5%;
+    position: absolute;
+    z-index: 1;
+    width: 288.57;
+height: 370.35;
+}
+.dwhww{
+    top: 851%;
+    left: 13.6%;
+    position: absolute;
+    z-index: 2;
+    width: 288.57;
+height: 370.35;
+}
+.ssq{
+    padding-left: 40%;
+}
+.lao{
+    border-radius: 12px;
+   border: 2px solid  #A0E0FF ;
+   width: 298px;
+   height: 64px;
+     position: relative;
+}
+.opws{
+    display: flex;
+    gap: 10%;
+     font-family: "Manrope";
+   padding-left: 1%;
+}
+.ila{
+     background-color: rgba(242, 250, 255, 1);
+}
+.dto{
+    width: 32px;
+    height: 32px;
+}
+.wml{
+    display: flex;
+    gap: 65%;
+     font-family: "Manrope";
+      border-top: 2px solid rgba(182, 230, 255, 1);
+    padding-top: 2%;
+}
+.cpc{
+    display: flex;
+    gap: 4%;
+}
+.sle{
+    position: absolute;
+    left: 8.5%;
+}
+.slee{
+    position: absolute;
+    left: 41.5%;
+}
+.kko{
+    display: flex;
+    gap: 7%;
+    margin-top: 4%;
+    margin-bottom: 10%;
+     font-family: "Manrope";
+    align-items: center;
+    justify-content: center;
+}
+.fwo{
+    align-items: center;
+    display: flex;
+    
+}
+.xp{
+    display: flex;
+    width: 778px;
+    height: 340px;
+    margin-left: 148px;
+    margin-right: 50px;
+      font-family: "Manrope";
+    align-items: center;
+   border-radius: 28px;
+   border: 2px;
+   position: relative;
+   z-index: 0;
+   margin-bottom: 7%;
+background-color:   rgba(0, 140, 208, 1) ;
+}
+.xxp{
+    display: flex;
+    width: 778px;
+    height: 340px;
+    margin-left: 148px;
+    margin-right: 50px;
+      font-family: "Manrope";
+    align-items: center;
+   border-radius: 28px;
+   border: 2px;
+   position: relative;
+   z-index: 1;
+background-color:   rgba(0, 140, 208, 1) ;
+
+}
+.azt{
+      position: absolute;
+     z-index: 0;
+     left: 7%;
+     top: 776.5%;
+}
+.azzt{
+      position: absolute;
+     z-index: 0;
+     left: 77%;
+     top: 916.5%;
+   
+}
+.roy{
+    color: rgba(255, 255, 255, 1);
+}
+.wll{
+    align-items: center;
+    display: flex;
+   gap: 2px;
+   top: 76%;
+    justify-content: center;
+    width: 349px;
+    height: 44px;
+     font-family: "Manrope";
+    left: 35%;
+    z-index: 0;
+    position: absolute;
+    border-radius: 10px;
+    border: none;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+    background: rgba(255, 255, 255, 1);
+}
+.roi{
+    border-radius: 100%;
+    width: 52px;
+/* padding-bottom: 16px;*/
+padding-top: 8px; 
+color: white;
+height: 45px;
+    background: linear-gradient(101.91deg, #A7E2FF 0%, #0095DE 87.74%);
+text-align: center;
+position: relative;
+ font-family: "Manrope";
+
+}
+.aff{
+    border: 2px solid  #C5ECFF ;
+    padding: 35px;
+    position: relative;
+    margin-top: 3%;
+    border-radius: 24px;
+     font-family: "Manrope";
+}
+.zbz{
+    align-items: center;
+     font-family: "Manrope";
+}
+.kd{
+    z-index: 0;
+    top: 227.5%;
+    position: absolute;
+    right: 85%;
+     font-family: "Manrope";
+}
+.bvn{
+    padding: 18px 36px;
+     font-family: "Manrope";
+    border-radius: 12px;
+    background: rgba(0, 164, 244, 1);
+border: none;
+}
+.dk{
+      z-index: 0;
+    top: 338%;
+    position: absolute;
+    right: -1%;
+     font-family: "Manrope";
+}
+.iot{
+    font-weight: 700;
+   font-size: 46px;
+}
+.bcm{
+    font-weight: 700;
+   font-size: 32px;
+      font-family: "Manrope";
+}
+.hd{
+    display: flex;
+    gap: 5%;
+    width: 103%;
+}
+.dh{
+    display: flex;
+    gap: 3%;
+    width: 107%;
+}
+
+.ma{
+   
+     position: absolute;
+    z-index: 0;
+    right: 87%;
+     font-family: "Manrope";
+top: 171%;
+
+}
+.fc{
+    margin-bottom: 6%;
+     font-family: "Manrope";
+}
+.mb{
+     font-family: "Manrope";
+     font-weight: 800; 
+}
+.xz{
+    display: flex;
+    gap: 0%;
+     font-family: "Manrope";
+    align-items: center;
+    z-index: 1;
+    position: relative;
+}
+.all{
+    gap: 3%;
+    display: flex;
+     font-family: "Manrope";
+}
+
+.jk{
+   padding: 16px 8px;
+    border-radius: 12px;  
+    border: 1px solid #E7E7E7;
+    width: 224px;
+     font-family: "Manrope";
+}
+.ol{
+    color: #FFFFFF;
+    background-color: #00A4F4;
+    align-items: center;
+    border-radius: 12px;
+  padding: 18px 20px;
+  display: flex;
+  gap: 7px;
+ border: none;
+   font-family: "Manrope";
+}
+.olll{
+    color: #FFFFFF;
+    background-color: #00A4F4;
+    align-items: center;
+    border-radius: 12px;
+ width: 205px;
+ height: 64px;
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+border: none;
+   font-family: "Manrope";
+}
+.sf{
+    align-content: end;
+     font-family: "Manrope";
+}
+.nn{
+    display: flex;
+  font-family: "Manrope";
+    gap: 4.5%;
+margin-bottom: 3%;
+}
+.icon{
+    width: 32px;
+    height: 32px;
+     font-family: "Manrope";
+}
+.sm{
+    display: flex;
+    gap: 2%;
+    align-items: center; 
+     font-family: "Manrope";
+}
+.jf{
+border:1px solid  rgba(149, 221, 255, 1);
+
+background: radial-gradient(114.87% 113.36% at 40.95% -10.45%, #FFFFFF 32.81%, #F8FDFF 97.64%) /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+ z-index: 1;
+ padding: 0 39px;
+ margin-left: 20px;
+ margin-right: 20px;
+border-radius: 28px;
+  position: relative;
+  margin-bottom: 10%;
+   font-family: "Manrope";
+}
+
+.yo{
+text-align: center;
+ font-family: "Manrope";
+}
+.wq{
+    color: rgba(0, 105, 171, 1);
+  font-family: "Manrope";
+     font-weight: 700;
+     font-size: 32px;
+}
+.fg{
+    display: flex;
+    gap: 40px;
+ font-family: "Manrope";
+}
+.zs{
+    position: absolute;
+    top: 57%;
+    z-index: 0;
+    right: -2%;
+     font-family: "Manrope";
+}
+.as{
+   color:rgba(0, 132, 212, 1) ;
+  font-family: "Manrope";
+}
+.butt{
+    color: rgba(255, 255, 255, 1);
+    background: linear-gradient(101.91deg, #A7E2FF 0%, #0095DE 87.74%);
+border-radius: 12px;
+padding-left: 36px;  
+padding-top: 20px;
+padding-right: 36px;
+padding-bottom: 20px;
+font-family: "Manrope";
+border: none;
+}
